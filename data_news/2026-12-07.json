@@ -1,0 +1,98 @@
+{
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07 17:01",
+  "header": "[12월 7일(월) 주요 이슈]",
+  "category_order": [
+    "자사 및 계열사 이슈",
+    "정부/국회",
+    "경쟁사/해외이슈",
+    "산업동향"
+  ],
+  "categories": {
+    "자사 및 계열사 이슈": [
+      {
+        "title": "미투온, 카카오게임즈 피인수 소식에 상한가",
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1DaTZfazRiaVh1OFZKZktsRlZDdGxrOUpGT2NtMlB5ZkZ3Y29EYjdUeXlRdHdqdjBvMEpBYmZuWHRSa1lMQ3VtOUFiUjFxWlpmVWJBamFEWFB0LU1BUEdLUk9LVk9uQ19G?oc=5&hl=ko&gl=KR&ceid=KR%3Ako",
+        "source": "TradingView",
+        "summary": ""
+      },
+      {
+        "title": "창사 첫 파업 카카오, 이달 29일 추",
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE96VGQ3aGpmNW5BTHRqZFNMUkwyMzlUaHJzaGlWeFBGWU1CVkJXVVk3bC01V0ExcHphakpNQUNxclBCTFU3UUt1V0YzRndPQmhPUE5aTzBXMVVINjAyYVZTTGI5RDhsSDZE?oc=5&hl=ko&gl=KR&ceid=KR%3Ako",
+        "source": "이투데이",
+        "summary": ""
+      },
+      {
+        "title": "정신아 카카오 대표, 카카오톡 허위 신고 악용에 무고한 이용자 제재…\"검증 로직 오류\"",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5MVHl4MkpUdnVLSDNTVFcyaHVydVFxR0l5RlBLcVQxN0t0Z2l2TlpJMGNRMEJyeVY1eTh2WTZGNTN6Y3Q3MGVJV1d2RE11S0k3dFZQTmZ3eWZuTGFHWDNORjMxeEdsV2s?oc=5&hl=ko&gl=KR&ceid=KR%3Ako",
+        "source": "CEO저널",
+        "summary": ""
+      }
+    ],
+    "정부/국회": [
+      {
+        "title": "과기정통부, 오픈AI·구글·피클 등과 AI 에이전트 협력방안 논의",
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBnUmF0WnFwYnhpZmQyVGoyLURra1ZVaVBhdmphLTdEanFzWDdJT2JuM05lRl9GckRWWUVaVXJYT2J1Z19GMEw5YThpVVJjQUxSb0Q0Z2VBUDg3WjVaT0oxaVA3NHJlSGFh?oc=5&hl=ko&gl=KR&ceid=KR%3Ako",
+        "source": "테크월드",
+        "summary": ""
+      },
+      {
+        "title": "주병기 공정위원장, OECD 경쟁위 참석…AI·자본시장 경쟁정책 논의",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE92TGtzSHlWUG4xSnZkY005T1o0UXZpQ2pzWW5LWmFmQXgySHBqeW16cFVZdnBnWnNCN0VnVkdXSEJaTUZzdk9Ta2trMm1LUHdRMElsdklR?oc=5&hl=ko&gl=KR&ceid=KR%3Ako",
+        "source": "헤럴드경제",
+        "summary": ""
+      },
+      {
+        "title": "AI전략위 ‘청년 도약 TF’ 가동…“정부AX 사업 연계 일자리 발굴”",
+        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE13MlVsNTBFTDE2Mm10NzQ5NnpObFUzbDZHTEpHbWRKeks0dGtHUFg3WjRJWDFJSzRIZW5qeUw1YkNfaVZtdjJBNm1qNWRReFRfYktUVk5CazJRTlpYRTNMQjRaeTU?oc=5&hl=ko&gl=KR&ceid=KR%3Ako",
+        "source": "디지털데일리",
+        "summary": ""
+      },
+      {
+        "title": "국회 금융입법 속도…해킹 과징금·ESG 공시·디지털자산법 처리 '주목'",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1NVHpVMFc1TDJMVzZtY1k2RzJ2dTFGZEl2QndsMUFTVFdCOGhzNnN2YzZnc010SXRMR0U3VlNFc2FUcm5uRTlKTzlMejlZRHZwR0h2aG9jY0l0V1NfX0FZa0Z4aDRpVTItM3o4aA?oc=5&hl=ko&gl=KR&ceid=KR%3Ako",
+        "source": "ER 이코노믹리뷰",
+        "summary": ""
+      },
+      {
+        "title": "[영상] 한국어 시리 안내부터 1년 반, 아이폰16 AI 광고 애플 공정위 심의",
+        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE04Q0VtSVFJX1B1cmdmSGttQ0VseldoNENQalZCQzF4b2hLTUppTEpWd1phTjhadEdzdXV6QnlDLTh5TmVld3Q5bGdkRFM3d2ZQLUtMT1hrOHFuWjFnVC0weEllRDLSAWhBVV95cUxQaHlHaUlpejlvakFZNGFzZllhOFgtN2RWZnhBWFZiVVY2RWJGemR4ck9id2l6ekNPWVFNeEhWUW5SUWJmc0V3QWdPYllNRkJ1MWljUjZkeFNsWGlWTGpWMkExcTJBVV95Zw?oc=5&hl=ko&gl=KR&ceid=KR%3Ako",
+        "source": "경인방송 뉴스",
+        "summary": ""
+      }
+    ],
+    "경쟁사/해외이슈": [
+      {
+        "title": "[쿠팡 사태 1년, 책임의 무게를 묻다] ①쿠팡 4236억 vs SKT 1348억 vs 듀오 12억…같은 정보유출, 다른 청구서",
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Ic2xyeW1NM1dseHBDSi1qeVMyVGxjUGxlTWhMX2VFV05UQlBQTWx1R1FRNzNPanYzeWo3NzFIRTV6ZzRTaEp0MEZvV2xGOU9wZ3lZV2RaZnlJZUszTGprWDJ3dy04WEI4?oc=5&hl=ko&gl=KR&ceid=KR%3Ako",
+        "source": "www.ebn.co.kr",
+        "summary": ""
+      },
+      {
+        "title": "앞서가는 네이버…내년 데이터센터 물량도 절반 확보",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE81Z2s1ZThyajlGUmtiTlVOczBZc0Znb1Z0M0FKS0dGanlhYm40UlhLQzR2TzRJeEtsSDNtRGtzYWdqZEpKSE9nbnNxZWFEN3Bjckt2N2M0ZVpvdw?oc=5&hl=ko&gl=KR&ceid=KR%3Ako",
+        "source": "한국경제",
+        "summary": ""
+      },
+      {
+        "title": "구글, 앤트로픽, 오픈AI 분석",
+        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQYm9IQWJDNGNYYVpxbWNEX1Q4UjlZV2NaT2hvZE1mOEpzRnpQVjc3aHF0cVp6anVLczFsVk9TTzRKZ2c3N2tueFFuT1g3R2FpdGxseUtHYWlvUDQyV3JKRndGUWNrU0tDYndLU2FkSjB5S0VMaGQ0ZmZfYjdneGtyd2xmUEJGeXVtaGFlaEhoUm01c0taZnpB?oc=5&hl=ko&gl=KR&ceid=KR%3Ako",
+        "source": "네이버 프리미엄콘텐츠",
+        "summary": ""
+      },
+      {
+        "title": "KT, 구글AI·휴대폰 보험 혜택 결합요금제 출시",
+        "link": "https://news.google.com/rss/articles/CBMiwAVBVV95cUxObWRtUVNSQW5kNjRtbzRoSUZ1RUlBZ3ZobkNEdUxMTGtReHV2SlBFb015SXlsYnJ0V0oxVDlEZVo3d3Vzb2ZSN3J6R2YtR1MxM1N5SXNHUUtSUzhqYmM2U2dZN1paUGFSSDd2SURWeEVwRGpXV0dkTWE3aVpCbDlKWEZtQ1FVd1VKeHlJT19UbVlKMHVJRUZObW93OThWQWxfeS11OWJ1czJxdWJvNFpORUE4SFpvUDNwUGZVbFdJcXdfMVktNG43TTNzNXJ1QTdrdE1GYmZUTEtMQ0pWNVhNN0hkZEgzWTg4dkR4RzFvdnVfZ09kcWt0QlBwWkdINlNWMWR6Ull3YWhhMFJ1aDZPaUp4VFZUYUFTdjY4alU5MjRLZFUyTU1zWUJRM1JBRzFLVzc0VlR4SUdqS1p3LWVlTHVwcUFHNTZTREY3Qno0Z3BrYWJMV0YwczJmalVFdHR2a0gyMXJjbDBSV3dOZ3hqQ0VBZ0dwNXRlMm5MX052Mzd6VVNLblN2Z1NGbEFLeGNFYWhnZG1Fb2ZvSEx2WEcxWVYwZ2laQmdJcXJjaWxjY1NsZWRpSVRfdldaaHZkRjJkb1pqdUtCVk93Uy14Q1lsNVNleDh4TTJXOFJickhDUU9ZdEdHcXNld0xEX1hmRFlzcjVfQTBpM2x2bkcxQjltTUVWX0hHbmx4SU9LNHhFM25Mc1dCSzUzOFkxMFUzT3hleXlyaFd5NFhIbndEcWxCNFNZb25uSzJkSDZIT0JRa2ctZ2J4X1FBUjZQSmlaRTZHTmN6eDZvOUNuUHBnUHVnQXZXUDhkR3VFRC1leGxDX3ZIdW93ajF4V3FsQlFLVzRaZnJrQXl4eFptRkx1ZkxHUEdVbENnUS15MzFwVjctY2VVb3RMVlhCT0RNa29zdS1rclJ3NlU5aF8tbXRKb203SQ?oc=5&hl=ko&gl=KR&ceid=KR%3Ako",
+        "source": "전자신문",
+        "summary": ""
+      },
+      {
+        "title": "틈새 검색 잡은 '네이버 AI 광고' … 비용 줄고 매출 늘고",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5LYXpxcWlYT2NJZ1lBdW5ZdXIzaFBQc1BBOW9SSXBLcGlXalN0cjdhRlVhcUplTTJicjEwVDIzTEUyQVVxekMxZEFWNU1rbVh1Vm9rTU5zbm9ONnhNeEVSRE1MYlR2QXNQdEtyTXJwONIBc0FVX3lxTE5KZUZXQy03dmhOWHhJYmYzQ01kYlo5R1l1ei03cTJhd29XVUVsOUdSX2hOOXQzU0R4OWRUUmdSd1ZjTWRNZ1piWXdBdE94SDBHaHVCSjlQTkpCNV9fN2tJZlh2dWFHTXdDSE1vX2tzSG5NczQ?oc=5&hl=ko&gl=KR&ceid=KR%3Ako",
+        "source": "세이프타임즈",
+        "summary": ""
+      }
+    ],
+    "산업동향": []
+  }
+}

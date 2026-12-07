@@ -2,12 +2,19 @@
   "overall": "주의",
   "warnings": [
     "QA failed: 402 RESOURCE_EXHAUSTED. {'error': {'code': 402, 'message': 'Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. ', 'status': 'RESOURCE_EXHAUSTED'}}",
-    "본문추출실패 기사가 11개로 v29 상한 1개를 초과함",
+    "경쟁사/해외 섹션 부적합 가능: 앞서가는 네이버…내년 데이터센터 물량도 절반 확보 / v28_competitor_without_direct_action",
+    "경쟁사/해외 섹션 부적합 가능: 구글, 앤트로픽, 오픈AI 분석 / v28_competitor_without_direct_action",
+    "본문추출실패 기사가 8개로 v29 상한 1개를 초과함",
+    "v43 품질통과 후보 부족: 정부/국회 0건 / hard minimum 3건",
     "v43 품질통과 후보 부족: 산업동향 0건 / hard minimum 1건"
   ],
   "suggested_human_checks": [
-    "본문추출실패 기사가 11개로 v29 상한 1개를 초과함",
-    "v42: daily-safe rescue counts self=3, gov=3, comp=5, industry=0",
-    "v43: hard_min self=3/2, gov=3/3, comp=5/3, industry=0/1; soft_target self=3, gov=5, comp=4, industry=1"
+    "경쟁사/해외 섹션 부적합 가능: 앞서가는 네이버…내년 데이터센터 물량도 절반 확보 / v28_competitor_without_direct_action",
+    "경쟁사/해외 섹션 부적합 가능: 구글, 앤트로픽, 오픈AI 분석 / v28_competitor_without_direct_action",
+    "본문추출실패 기사가 8개로 v29 상한 1개를 초과함",
+    "v41: 월요일 수집기간 적용(2026-12-04 00:00~2026-12-07 17:01 KST)",
+    "v42: daily-safe rescue counts self=3, gov=0, comp=5, industry=0",
+    "v42: 월요일 금요일~당일 수집기간 적용(2026-12-04 00:00~2026-12-07 17:01 KST)",
+    "v43: hard_min self=3/2, gov=0/3, comp=5/3, industry=0/1; soft_target self=3, gov=5, comp=4, industry=1"
   ]
 }
