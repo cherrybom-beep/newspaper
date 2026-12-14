@@ -1,17 +1,20 @@
 {
   "overall": "주의",
   "warnings": [
-    "QA failed: 402 RESOURCE_EXHAUSTED. {'error': {'code': 402, 'message': 'Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. ', 'status': 'RESOURCE_EXHAUSTED'}}",
-    "본문추출실패 기사가 8개로 v29 상한 1개를 초과함",
-    "섹션 부적합 가능: 정부_국회 / 방미통위, AI 시대 이용자 보호방안 모색…동의의결제 검토 / korean_regulator_enforcement_against_competitor_as_competitor_risk",
-    "섹션 부적합 가능: 정부_국회 / 해킹 취약점 발견되면 서비스 중단…금융위, PG·온투업 보안규제 강화 / korean_regulator_enforcement_against_competitor_as_competitor_risk",
+    "QA failed: 402 RESOURCE_EXHAUSTED. {'error': {'code': 402, 'message': 'Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Learn more at https://aistudio.google.com/docs/billing#prepay. ', 'status': 'RESOURCE_EXHAUSTED'}}",
+    "경쟁사/해외 섹션 부적합 가능: [영상] 엔비디아, 수출규제 위반에 ‘벌금 폭탄’ 예고...재무 리스크 부각 / v28_competitor_without_direct_action",
+    "본문추출실패 기사가 7개로 v29 상한 1개를 초과함",
+    "섹션 부적합 가능: 정부_국회 / 방미통위, AI 확산에 이용자 보호 제도 개선…동의의결제 검토 / korean_regulator_enforcement_against_competitor_as_competitor_risk",
+    "v43 품질통과 후보 부족: 정부/국회 1건 / hard minimum 3건",
     "v43 품질통과 후보 부족: 산업동향 0건 / hard minimum 1건"
   ],
   "suggested_human_checks": [
-    "본문추출실패 기사가 8개로 v29 상한 1개를 초과함",
-    "섹션 부적합 가능: 정부_국회 / 방미통위, AI 시대 이용자 보호방안 모색…동의의결제 검토 / korean_regulator_enforcement_against_competitor_as_competitor_risk",
-    "섹션 부적합 가능: 정부_국회 / 해킹 취약점 발견되면 서비스 중단…금융위, PG·온투업 보안규제 강화 / korean_regulator_enforcement_against_competitor_as_competitor_risk",
-    "v42: daily-safe rescue counts self=2, gov=3, comp=3, industry=0",
-    "v43: hard_min self=2/2, gov=3/3, comp=3/3, industry=0/1; soft_target self=3, gov=5, comp=4, industry=1"
+    "경쟁사/해외 섹션 부적합 가능: [영상] 엔비디아, 수출규제 위반에 ‘벌금 폭탄’ 예고...재무 리스크 부각 / v28_competitor_without_direct_action",
+    "본문추출실패 기사가 7개로 v29 상한 1개를 초과함",
+    "섹션 부적합 가능: 정부_국회 / 방미통위, AI 확산에 이용자 보호 제도 개선…동의의결제 검토 / korean_regulator_enforcement_against_competitor_as_competitor_risk",
+    "v41: 월요일 수집기간 적용(2026-12-11 00:00~2026-12-14 23:11 KST)",
+    "v42: daily-safe rescue counts self=2, gov=1, comp=4, industry=0",
+    "v42: 월요일 금요일~당일 수집기간 적용(2026-12-11 00:00~2026-12-14 23:11 KST)",
+    "v43: hard_min self=2/2, gov=1/3, comp=4/3, industry=0/1; soft_target self=3, gov=5, comp=4, industry=1"
   ]
 }
