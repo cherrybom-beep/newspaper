@@ -2,16 +2,17 @@
   "overall": "주의",
   "warnings": [
     "QA failed: 402 RESOURCE_EXHAUSTED. {'error': {'code': 402, 'message': 'Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support. Learn more at https://aistudio.google.com/docs/billing#prepay. ', 'status': 'RESOURCE_EXHAUSTED'}}",
-    "경쟁사/해외 섹션 부적합 가능: 네이버·엔비디아 AI 팩토리 본격화…90억달러 인프라 구축 법인 출범 / v28_competitor_without_direct_action",
-    "경쟁사/해외 섹션 부적합 가능: AI 비서가 내 돈을 대신 보내면 책임은 누구에게…금융위 ‘금융권 AX 추진방안’이 정한 3단계 실증과 이용자 승인 원칙 / v28_competitor_without_core_actor",
+    "경쟁사/해외 섹션 부적합 가능: [네이버 AI 팩토리] 90억달러 인프라, 엔비디아·브룩필드 역할 분담 / v28_competitor_without_direct_action",
+    "경쟁사/해외 섹션 부적합 가능: [분석] 리벨리온을 둘러싼 삼성·SKT·KT·엔비디아의 셈법 / v28_competitor_without_direct_action",
     "본문추출실패 기사가 9개로 v29 상한 1개를 초과함",
+    "v43 품질통과 후보 부족: 정부/국회 2건 / hard minimum 3건",
     "v43 품질통과 후보 부족: 산업동향 0건 / hard minimum 1건"
   ],
   "suggested_human_checks": [
-    "경쟁사/해외 섹션 부적합 가능: 네이버·엔비디아 AI 팩토리 본격화…90억달러 인프라 구축 법인 출범 / v28_competitor_without_direct_action",
-    "경쟁사/해외 섹션 부적합 가능: AI 비서가 내 돈을 대신 보내면 책임은 누구에게…금융위 ‘금융권 AX 추진방안’이 정한 3단계 실증과 이용자 승인 원칙 / v28_competitor_without_core_actor",
+    "경쟁사/해외 섹션 부적합 가능: [네이버 AI 팩토리] 90억달러 인프라, 엔비디아·브룩필드 역할 분담 / v28_competitor_without_direct_action",
+    "경쟁사/해외 섹션 부적합 가능: [분석] 리벨리온을 둘러싼 삼성·SKT·KT·엔비디아의 셈법 / v28_competitor_without_direct_action",
     "본문추출실패 기사가 9개로 v29 상한 1개를 초과함",
-    "v42: daily-safe rescue counts self=2, gov=3, comp=4, industry=0",
-    "v43: hard_min self=2/2, gov=3/3, comp=4/3, industry=0/1; soft_target self=3, gov=5, comp=4, industry=1"
+    "v42: daily-safe rescue counts self=2, gov=2, comp=5, industry=0",
+    "v43: hard_min self=2/2, gov=2/3, comp=5/3, industry=0/1; soft_target self=3, gov=5, comp=4, industry=1"
   ]
 }
