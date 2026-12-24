@@ -1,0 +1,66 @@
+[12월 24일(목) 주요 이슈]
+
+☑️ 자사 및 계열사 이슈
+
+1️⃣ 카카오, AI로 공정거래 자율준수 강화…우수사례 포상
+https://news.google.com/rss/articles/CBMigAFBVV95cUxOai1fT0dvdDNORllPckRYZnZ1alNLYVFYVWtiNVhLc2R2ak1rcGVrbmtsc2p5WUs0UFNUVG16YXl5WFBnM2wwUUZjQ3QtREc1ZDZoWE5FaEhxd2x5cm5TbGRMSkgzSE5iblFLSTktVm56RWRYZGtOUF9kX1ptcEVjRA?oc=5&hl=ko&gl=KR&ceid=KR%3Ako
+(이데일리)
+
+
+2️⃣ 카카오, 공공혁신 어워즈 첫 개최…공공기관 우수사례 30곳 선정
+https://news.google.com/rss/articles/CBMiUkFVX3lxTFA1MHlZdjBLWE02WTF1SlI0OG9ua3VsbkljaWYxZE9VRzE4S2lfUkRGek5pM0FCazVwVHdZQXVPQmZyemZqdkVBdVFLZVU4Xzc1b0E?oc=5&hl=ko&gl=KR&ceid=KR%3Ako
+(매일경제 마켓)
+
+
+☑️ 정부/국회
+
+1️⃣ 과기정통부, SK브로드밴드 분할 조건부 인가…AI 인프라 전문기업 ‘SK호라이즌’ 출범
+https://news.google.com/rss/articles/CBMiaEFVX3lxTE12elhtUUNGWEVoZ2Z3UTR1RGZldXJiRlZCVUhfbGx0TE03bUlJM0JvZ1FEdGowb3VVSEhBdndVYjhaZmZCVi02SEpiMkF3aWxPbnl3MkR4bkRSdHdpOHJkVjBqaVJNUXp2?oc=5&hl=ko&gl=KR&ceid=KR%3Ako
+(테크월드)
+
+
+2️⃣ 공정위, 쿠팡 '조사방해' 제재 착수
+https://news.google.com/rss/articles/CBMiWkFVX3lxTE8tcUpySTdIRWx1OGgwWktPbUdfaUF1NmlCbFNUbmlrSTF0SEhXVWJiVENrWUpia2N1ekM0Y0dRUWhGNHVRVC1GamM0dUQ0WmZwb2dabXU3UXVKUQ?oc=5&hl=ko&gl=KR&ceid=KR%3Ako
+(한국경제)
+
+
+3️⃣ 애플, 방미통위 시정명령 공개…앱스토어 위법·과징금 208억 원
+https://news.google.com/rss/articles/CBMivAJBVV95cUxQOWJMcmwxVG1aLXgyaVV0TjhOLURJV040MUpaTTNmQVFIVzB2dlYxM1pGenppUTJfM0IzRUpBMDc4XzNHeGtJcGhxcDhfZVctYXR6aGtVVDk1cF9UTkdoZ3ZJTDBycExWMVVtcUdZVXZzNFcyNERrcUVPajR4c2FsOEZlVkcyR0FQVlNWTzlPdC1odFhkTmxMd3hRMHNCZHNSTEowY2VjdkJJZjlCYWFfUTFsWW5fV0hha0xDNkZPWlZ1UXkwdnc1LVRuNTVBVlZUUHpZOHlaLVJBNm1Od3p1R1BwdzBmclNaS2h6a0owZ05oRVNqdEl2dldnT3VaZmxfMVNuR3N1Qm5CbmViRWlIdTdYRkZwN2NESHo4N2VlQXdrbEYwWVUtX1FSb2pjS2M4RUhsR3VHV2Zvd0RT?oc=5&hl=ko&gl=KR&ceid=KR%3Ako
+(테크42)
+
+
+4️⃣ 개인정보위, AI 시대 아동·청소년 개인정보 보호 강화…디지털 잊힐 권리 법제화
+https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1JTzRELVBBRkRMY0FuU2J0eUFVaHVjYXNTWV9qdV9KS2x0MXFQb2lxMmhOTmV0ZEw2SjdSNnpyMWJkdEJvX0pWLUM2TU1xOGdkbFN0TmxxazRvN0FJUkN3bjVYUnJMSTA?oc=5&hl=ko&gl=KR&ceid=KR%3Ako
+(인공지능신문)
+
+
+5️⃣ 카이로랩스, 과기정통부·NIA ‘2026 모두의 AI 성장사다리’ Top-Tier 프로젝트 선정
+https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9qUlpZd1F4YjVhSmZ3bDk3WG1fNzhqeW5CUWdvLW96SXJBV2RLdm9KYjhSUXN1ejhfN2lJX19XVHdfU3p2NjNOTWFETzNWNmJzX0VZV0JrRENrQ0t1Vmw0UmVXdmlWRGs?oc=5&hl=ko&gl=KR&ceid=KR%3Ako
+(경인신문)
+
+
+☑️ 경쟁사/해외이슈
+
+1️⃣ LS사우타·네이버클라우드, AI 기반 데이터센터 냉각운전 최적화 기술검증 완료
+https://news.google.com/rss/articles/CBMiakFVX3lxTE5CeUlkZldZLVFqZ2JFb1NrMk5FbjlhLWpYWEs5N1ByM2dWckhjMkhvV1JJZWdXWDJCUlh1Sm52b25pMEZLWG5Ya2Vack9pM09OdFVJZV9aenlSU29RYnJ3bHFVSEliZ2hVeFE?oc=5&hl=ko&gl=KR&ceid=KR%3Ako
+(냉동공조저널)
+
+
+2️⃣ SKT, 싱텔부터 엔비디아까지…6G 상용화 대비 글로벌 협력 강화
+https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcy1qTzNOVEtqVGtPaGNhMW5QUXFqeml2TGdrU2R1TjdtMWdFMk5oYlZvZjVvYWNMWTdkUnlTQjZxSkdQSGllVHhFQ2owcThSZ09mZXVoUDBPa1gyRHBTN3YzUk8zajNiXzFUMTRmaUQzb3VGMzhNOGFWZFBRWDk0ZVd0Y2hCR0Rk?oc=5&hl=ko&gl=KR&ceid=KR%3Ako
+(글로벌이코노믹)
+
+
+3️⃣ 오픈AI·앤트로픽이 반년에 받은 2,170억 달러, 닷컴 정점 1년치의 두 배… 그 돈이 흘러간 상장사 성적표
+https://news.google.com/rss/articles/CBMilAFBVV95cUxNTlMta0FPTmlDd3NOTHE4akFGSWdvdTJGWnpBUEZLdTRCWkxBYjhmeS1hUEJXUWpPQV9YMm9nbk9SMUNtYktrYUpYRU91aEJWMlN4T1JNaV9jeDVjT2RMQThwY1cwMExJcFhYMHg2MkQ5ajF2Z3VZWjNSdmM1b3dOaDFBSGtSbjdGb2o5ajQ1eGxGX2xX?oc=5&hl=ko&gl=KR&ceid=KR%3Ako
+(네이버 프리미엄콘텐츠)
+
+
+4️⃣ 네이버 AI비서 '버드', 구글 앱마켓 생산성 1위…출시 일주일만
+https://news.google.com/rss/articles/CBMiW0FVX3lxTE1XdXlKOG4tR3pNOEFwdGlzQmxhYV9NTnVKSGpjOFd6ZGFDc1Exa2wza0lBQWFXM1I4c01HVjZtNWljSUEyaWJqbG1xWU5xVW1oeHRjX0JWcUpHWEHSAWBBVV95cUxQdml6dDg5amFYdU41UWRtelRWY2FfRy1GTEdBMDdnSElVMi1wYnFaOE1jX2wzQUluYXJyZmxLT0VVbF9rWmFDUmVkQlNkZWFfX3kwbkhOQ0R2eDVha3dBMkM?oc=5&hl=ko&gl=KR&ceid=KR%3Ako
+(연합뉴스)
+
+
+5️⃣ 네이버 MYBOX, 1년의 추억을 120초 영상으로…클라우드의 진화
+https://news.google.com/rss/articles/CBMib0FVX3lxTE5MU2RwQ2Z0ekNXUmFVcWVIWmxBck96MXZYRWpYMmUtNGdGRmlXUVV5RmREalk0QlU5dGE5YU41ejVGOFpBbE5xRmhqWU5vNlhBN2dobGFSd2RNQ0ktUmtrOS0yS0pqOXFaaVZGYjJNdw?oc=5&hl=ko&gl=KR&ceid=KR%3Ako
+(이코노미사이언스)
